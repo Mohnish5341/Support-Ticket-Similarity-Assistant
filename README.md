@@ -1,4 +1,18 @@
-# Support Ticket Similarity Assistant
+<div align="center">
+
+# 🎫 Support Ticket Similarity Assistant
+
+*Semantic ticket retrieval and AI-powered resolution recommendations for Solari Analytics*
+
+</div>
+
+
+
+<div align="center">
+  <img src="assets/Screen.png" alt="Support Ticket Similarity Assistant UI" width="860" />
+</div>
+
+---
 
 ## Overview
 
