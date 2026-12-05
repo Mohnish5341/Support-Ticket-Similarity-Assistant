@@ -6,7 +6,7 @@
 
 </div>
 
-
+https://github.com/user-attachments/assets/3c251e8d-2f08-4f35-93d5-ff970e000db7
 
 <div align="center">
   <img src="assets/Screen.png" alt="Support Ticket Similarity Assistant UI" width="860" />
